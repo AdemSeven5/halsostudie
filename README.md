@@ -1,4 +1,4 @@
-# Hälsostudie – del 1
+# Hälsostudie – del 2
 
 Författare: Adem Seven  
 Pythonversion: 3.14.7
@@ -23,6 +23,25 @@ statistik, visualisering, simulering och hypotestest.
 - Ett 95-procentigt konfidensintervall för genomsnittligt övertryck.
 - Ett ensidigt Welchs t-test som jämför övertryck hos
   rökare och icke-rökare.
+
+## Nytt i del 2
+
+Del 2 bygger vidare på analysen från del 1. Delar av koden har
+flyttats till funktioner och moduler för att kunna återanvändas.
+
+| Ny fil | Innehåll |
+|---|---|
+| `src/analys.py` | Funktionen `berakna_statistik` och klassen `HealthAnalyzer`, som sparar datatabellen och beräknar statistik. |
+| `src/visualisering.py` | Funktionen `rita_blodtryck`, som visar blodtryckshistogrammet. |
+| `src/__init__.py` | Markerar mappen `src` som ett Pythonpaket. |
+
+Jag har även undersökt sambandet mellan ålder och övertryck med
+linjär regression i NumPy. Analysen använder matriser och vektorer.
+Resultatet visas i ett spridningsdiagram med en regressionslinje.
+
+Modellens lutning är cirka 0,536 mmHg per år och R² är cirka 0,369
+på samma dataset som modellen anpassades till. Metoden, resultaten
+och begränsningarna förklaras i notebookens Markdown-celler.
 
 ## Projektets filer
 
